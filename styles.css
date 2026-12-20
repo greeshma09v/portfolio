@@ -624,6 +624,43 @@ body {
   object-position: top;
 }
 
+/* Desktop screenshot with a phone screenshot overlapping its corner */
+.project-shots {
+  padding: 32px 28px;
+}
+
+.project-shots a {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.35);
+}
+
+.project-shots img {
+  display: block;
+  height: auto;
+}
+
+.project-shots .shot-desktop {
+  width: 88%;
+  justify-self: start;
+  border-radius: 10px;
+}
+
+.project-shots .shot-mobile {
+  position: absolute;
+  right: 24px;
+  bottom: 24px;
+  width: 25%;
+  border: 3px solid #111c2e;
+  border-radius: 16px;
+}
+
+.project-shots a:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
 .visual-1 { background: linear-gradient(135deg, #4f46e5, #7c3aed); }
 .visual-2 { background: linear-gradient(135deg, #0ea5e9, #6366f1); }
 .visual-3 { background: linear-gradient(135deg, #db2777, #f59e0b); }

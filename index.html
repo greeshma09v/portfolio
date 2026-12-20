@@ -98,8 +98,8 @@
   role: <span class="c-s">'Full-Stack Developer'</span>,
   frontend: [<span class="c-s">'React'</span>, <span class="c-s">'Next.js'</span>, <span class="c-s">'TypeScript'</span>],
   backend: [<span class="c-s">'Node.js'</span>, <span class="c-s">'Python'</span>, <span class="c-s">'FastAPI'</span>],
-  shipped: [<span class="c-s">'BillBuddy'</span>, <span class="c-s">'AI Interview Coach'</span>],
-  building: <span class="c-s">'StitchStock'</span>,
+  shipped: [<span class="c-s">'BillBuddy'</span>, <span class="c-s">'StitchStock'</span>,
+            <span class="c-s">'AI Interview Coach'</span>],
   openToWork: <span class="c-k">true</span>,
 };</code></pre>
           </div>
@@ -228,16 +228,21 @@
               <span class="visual-label">StitchStock</span>
             </div>
             <div class="project-body">
-              <h3>StitchStock <span class="badge">In progress</span></h3>
+              <h3>StitchStock</h3>
               <p class="project-summary">
-                A textile inventory management system for tracking fabric stock and materials, with a React frontend
-                and a FastAPI backend.
+                An inventory app for textile and stitching shops. It tracks fabric and materials by colour, width and
+                size, flags low stock, and records every stock movement and who made it.
               </p>
+              <ul class="project-points">
+                <li>Secure login with separate owner and staff permissions</li>
+                <li>Low-stock alerts, supplier records and a full transaction history</li>
+                <li>MCP server that lets AI assistants like Claude work with the inventory</li>
+              </ul>
               <ul class="tags" aria-label="Tech stack">
-                <li>React</li><li>Vite</li><li>FastAPI</li><li>Python</li>
+                <li>React</li><li>FastAPI</li><li>Python</li><li>PostgreSQL</li><li>MCP</li>
               </ul>
               <div class="project-actions">
-                <a class="btn btn-primary btn-sm" href="https://stitchstock-five.vercel.app/" target="_blank" rel="noopener">Live preview ↗</a>
+                <a class="btn btn-primary btn-sm" href="https://stitchstock-five.vercel.app/" target="_blank" rel="noopener">Live app ↗</a>
                 <a class="btn btn-outline btn-sm" href="https://github.com/greeshma09v/stitchstock" target="_blank" rel="noopener">Source code</a>
               </div>
             </div>
